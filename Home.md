@@ -1,8 +1,8 @@
 **Welcome to the KCServerMonitor wiki!**
-##软件说明：
+### 软件说明：
 KCServerMonitor为DMM游戏：《舰队collection》 的拆包工具。
 
-##KCServerMonitor功能：（按模块添加时间排序）
+### KCServerMonitor功能：（按模块添加时间排序）
 * 游戏`Api_Start2`内容 Diff功能
 * 游戏文件 下载功能
     *  游戏舰娘语音和地图（通过`Core.swf`内混淆代码计算下载文件名）
@@ -16,7 +16,7 @@ KCServerMonitor为DMM游戏：《舰队collection》 的拆包工具。
     *  活动前期拆包
 
 
-##感激
+### 感激
 感谢以下`个人/团队``直接/间接`提供的帮助，特此感谢：
 
 * [Core代码反混淆](https://github.com/yukixz) 
